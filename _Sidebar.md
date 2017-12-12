@@ -36,6 +36,10 @@
 <li>
 <a class="internal present" href="xxx">UHSDR SW Installation</a>
 <ul>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Firmware-and-Bootloader-Versioning-Scheme-Explanation">Bootloader & SW Versioning Scheme Explanation</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Bootloader-Installation">Bootloader Installation</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Firmware-Upgrades">Firmware Upgrades</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Firmware-FAQ">Firmware FAQ</a></li>
 
 </ul>
 </li>
