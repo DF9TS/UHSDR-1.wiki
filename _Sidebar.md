@@ -15,7 +15,7 @@
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR SW Installation</a>
 </li>
 <li>
-<a class="internal present" href="xxx">Theory of Operation</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Theory-of-operation">Theory of Operation</a>
 </li>
 
 <li>
