@@ -17,7 +17,7 @@
 </ul>
 </li>
 <li>
-<a class="internal present" href="/davidgilbertson/about-github/wiki/API">API</a>
+<a class="internal present" href="xxx">Building a mcHF SDR</a>
 <ul>
 <li><a class="internal present" href="/davidgilbertson/about-github/wiki/Assertion-testing">Assertion testing</a></li>
 <li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Async hooks</a></li>
