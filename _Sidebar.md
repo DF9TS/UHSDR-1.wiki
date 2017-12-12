@@ -19,11 +19,7 @@
 </li>
 
 <li>
-<a class="internal present" href="xxx">UHSDR SW Development</a>
-<ul>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Setting-up-Firmware-Development-Software">Setting up FW Dev.</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Windows-10-x64-Compiler-Setup-and-Build-Environment">Win10 x64 Compile & Build</a></li>
-</ul>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR SW Development</a>
 </li>
 
 
