@@ -9,7 +9,7 @@
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/Quick-Operating-Guide">Quick Operating Guide</a></li>
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/Operating-Manual---Menu">Operating Manual Menu</a></li>
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual">Adjustment and Configuration Manual</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Automatic-Carrier-Frequency-Tuning-----CW-TUNE-HELPER-&-SNAP-MODE">Auto CW TUNE HELPER & SNAP MODE</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Automatic-Carrier-Frequency-Tuning-----CW-TUNE-HELPER-&-SNAP-MODE">Auto CW TUNE & SNAP</a></li>
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/Automatic-Gain-Control-(AGC)">AGC</a></li>
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/Digimodes">Digimodes</a></li>
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/USB-CAT-and-AUDIO-Mode">USB CAT & AUDIO</a></li>
