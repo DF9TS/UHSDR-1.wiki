@@ -6,7 +6,7 @@
 <a class="internal present" href="xxx">UHSDR: Supported Hardware</a>
 <ul>
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/Operating-Manual">Operating Manual</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Anatomy-of-an-HTTP-Transaction">Anatomy of an HTTP Transaction</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Quick-Operating-Guide">Quick Operating Guide</a></li>
 </ul>
 </li>
 <li>
