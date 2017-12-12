@@ -28,4 +28,9 @@
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/White-screen-issue">White screen issue</a></li>
 </ul>
 </li>
+<li>
+<a class="internal present" href="xxx">Building a OVI40 SDR</a>
+<ul>
+</ul>
+</li>
 </ul>
