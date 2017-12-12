@@ -1,6 +1,6 @@
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
-            <p><a class="internal present" href="/davidgilbertson/about-github/wiki/Home">Home</a></p>
+            <p><a class="internal present" href="/df8oe/UHSDR/wiki">Home</a></p>
 <ul>
 <li>
 <a class="internal present" href="xxx">UHSDR: Supported Hardware</a>
