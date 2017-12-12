@@ -19,9 +19,13 @@
 <li>
 <a class="internal present" href="xxx">Building a mcHF SDR</a>
 <ul>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Assertion-testing">Assertion testing</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Async hooks</a></li>
+<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Assertion-testing">Technical Specifications of mcHF</a></li>
+<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Boards Revisions FAQ and Errata</a></li>
+<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Building Your Very Own mcHF</a></li>
+<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">FAQ and Errata 0.5 Boards</a></li>
+<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Recommended Modifications</a></li>
+<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Known Issues</a></li>
+<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">White screen issue</a></li>
 </ul>
 </li>
 </ul>
-
