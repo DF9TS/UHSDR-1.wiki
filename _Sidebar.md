@@ -19,13 +19,13 @@
 <li>
 <a class="internal present" href="xxx">Building a mcHF SDR</a>
 <ul>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Assertion-testing">mcHF Tech Specs</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Building a mcHF</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">PCB Revisions FAQ &Errata</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">V0.5 PCB FAQ & Errata</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Recommended Mods</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Known Issues</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">White screen issue</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Technical-Specifications-of-mcHF">mcHF Tech Specs</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF">Building a mcHF</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Boards-Revisions---FAQ-and-Errata">PCB Revisions FAQ &Errata</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/FAQ-and-Errata-0.5-Boards">V0.5 PCB FAQ & Errata</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Recommended-Modifications">Recommended Mods</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/Known-Issues">Known Issues</a></li>
+<li><a class="internal present" href="/df8oe/UHSDR/wiki/White-screen-issue">White screen issue</a></li>
 </ul>
 </li>
 </ul>
