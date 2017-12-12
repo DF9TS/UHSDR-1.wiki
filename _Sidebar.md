@@ -1,6 +1,6 @@
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
-            <p><a class="internal present" href="/df8oe/UHSDR/wiki">Home</a></p>
+            <p><a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki">Home</a></p>
 <ul>
 <li>
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHWDR:-Supported-Hardware">UHSDR: Supported Hardware</a>
