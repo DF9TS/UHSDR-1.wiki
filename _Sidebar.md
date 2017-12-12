@@ -41,6 +41,8 @@
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/Firmware-Upgrades">Firmware Upgrades</a></li>
 <li><a class="internal present" href="/df8oe/UHSDR/wiki/Firmware-FAQ">Firmware FAQ</a></li>
 <ul>
+</ul>
+</li>
 <li>
 <a class="internal present" href="xxx">Theory of Operation</a>
 <ul>
