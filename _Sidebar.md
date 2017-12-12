@@ -16,14 +16,6 @@
 </li>
 <li>
 <a class="internal present" href="xxx">Theory of Operation</a>
-<ul>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/How-does-your-UHSDR-software-DSP-work">How UHSDR software DSP works</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Noise-blanker">Noise Blanker</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Noise-reduction">Noise Reduction</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Spectrum-display-Magnify-mode-=-Zoom-FFT">Spectrum magnify - Zoom FFT</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Stereo-demodulation-=-Binaural-reception">Stereo & Binaural reception</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/S-Meter-&-dBm-Hz-display">S Meter & dBm Hz display</a></li>
-</ul>
 </li>
 
 <li>
