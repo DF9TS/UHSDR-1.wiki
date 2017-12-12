@@ -9,7 +9,7 @@
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-mcHF-SDR">Building a mcHF SDR</a>
 </li>
 <li>
-<a class="internal present" href="xxx">Building a OVI40 SDR</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-OVI40-SDR">Building a OVI40 SDR</a>
 </li>
 <li>
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR SW Installation</a>
