@@ -20,7 +20,7 @@
 <a class="internal present" href="xxx">Building a mcHF SDR</a>
 <ul>
 <li><a class="internal present" href="/davidgilbertson/about-github/wiki/Assertion-testing">mcHF Tech Specs</a></li>
-<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Building Your Very Own mcHF</a></li>
+<li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Building a mcHF</a></li>
 <li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">PCB Revisions FAQ &Errata</a></li>
 <li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">V0.5 PCB FAQ & Errata</a></li>
 <li><a class="internal present" href="/davidgilbertson/about-github/wiki/Async-hooks">Recommended Mods</a></li>
