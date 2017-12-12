@@ -10,18 +10,9 @@
 </li>
 <li>
 <a class="internal present" href="xxx">Building a OVI40 SDR</a>
-<ul>
-</ul>
 </li>
 <li>
-<a class="internal present" href="xxx">UHSDR SW Installation</a>
-<ul>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Firmware-and-Bootloader-Versioning-Scheme-Explanation">SW Versioning Scheme</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Bootloader-Installation">Bootloader Installation</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Firmware-Upgrades">Firmware Upgrades</a></li>
-<li><a class="internal present" href="/df8oe/UHSDR/wiki/Firmware-FAQ">Firmware FAQ</a></li>
-<ul>
-</ul>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR SW Installation</a>
 </li>
 <li>
 <a class="internal present" href="xxx">Theory of Operation</a>
