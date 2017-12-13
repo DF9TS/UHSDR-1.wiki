@@ -3,7 +3,7 @@
             <p><a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki">Home</a></p>
 <ul>
 <li>
-<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR:-Supported-Hardware">UHSDR: Supported SDR Hardware</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR:-Supported-Hardware">Supported SDR Hardware</a>
 </li>
 <li>
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR:-Manuals">UHSDR: Manuals</a>
