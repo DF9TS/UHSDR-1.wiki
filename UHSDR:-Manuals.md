@@ -1,4 +1,7 @@
+Previous manuals:
+* [EA3HZZ mcHF manual on gitbooks](https://www.gitbook.com/book/ea3hzz/mchf-manual/details)
 
+Manuals from UHSDR project:
 * [Operating-Manual](/df8oe/UHSDR/wiki/Operating-Manual)
 * [Quick Operating Guide](/df8oe/UHSDR/wiki/Quick-Operating-Guide)
 * [Operating Manual Menu](/df8oe/UHSDR/wiki/Operating-Manual---Menu)
