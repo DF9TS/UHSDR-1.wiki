@@ -9,20 +9,20 @@
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR:-Manuals">UHSDR: Manuals</a>
 </li>
 <li>
-<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-mcHF-SDR">Building a mcHF SDR</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-mcHF-SDR">mcHF: Building your own</a>
 </li>
 <li>
-<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-OVI40-SDR">Building a OVI40 SDR</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-OVI40-SDR">OVI40: Building your own</a>
 </li>
 <li>
-<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR SW Installation</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR: SW Installation</a>
 </li>
 <li>
-<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Theory-of-operation">Theory of Operation</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Theory-of-operation">UHSDR: Theory of Operation</a>
 </li>
 
 <li>
-<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR SW Development</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR: SW Development</a>
 </li>
 
 
