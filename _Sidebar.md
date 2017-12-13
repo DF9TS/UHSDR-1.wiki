@@ -15,7 +15,7 @@
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-OVI40-SDR">OVI40: Building your own SDR</a>
 </li>
 <li>
-<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR: SW Installation</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR: SW Installation on SDR</a>
 </li>
 <li>
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Theory-of-operation">UHSDR: Theory of Operation</a>
