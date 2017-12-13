@@ -22,7 +22,7 @@
 </li>
 
 <li>
-<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR: SW Development</a>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Development">UHSDR: SW Development</a>
 </li>
 
 
