@@ -27,3 +27,5 @@
 
 
 </ul>
+
+<<GlobalTOC("Table of Contents")>>
