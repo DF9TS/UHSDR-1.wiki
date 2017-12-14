@@ -1,6 +1,6 @@
 # Welcome to the UHSDR Project Wiki!
 
-[[_TOC_]]
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
 This wiki will serve as a community edited clearing house of information regarding firmware on all UHSDR (Universal Ham Software Defined Radio) supported radios such as the mcHF radio. With the UHSDR software being started as mcHF firmware, a lot of information is dedicated to the mcHF. Most of this applies to other supported radios (since they share the same firmware, with differences). 
 
