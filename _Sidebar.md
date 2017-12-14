@@ -2,6 +2,7 @@
           <div class="wiki-custom-sidebar  markdown-body">
             <p><a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki">UHSDR Wiki Home</a></p>
 <ul>
+[[_TOC_]]
 <li>
 <a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR:-Supported-Hardware">Supported SDR Hardware</a>
 </li>
