@@ -1,3 +1,5 @@
+<<GlobalTOC("Table of Contents")>>
+
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
             <p><a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki">UHSDR Wiki Home</a></p>
@@ -28,4 +30,4 @@
 
 </ul>
 
-<<GlobalTOC("Table of Contents")>>
+
